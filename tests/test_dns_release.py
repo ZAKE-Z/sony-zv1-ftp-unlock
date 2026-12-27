@@ -13,6 +13,20 @@ from fwtool.sony import dat,fdat
 class DnsReleaseTests(unittest.TestCase):
  def setUp(self):
   self.catalog=json.loads((ROOT/'resources/catalog.json').read_text())
+ def test_ftp_edit_upgrade_and_stock_restore(self):
+  final={v['target']:v['candidate_md5'] for v in zv1_ftp.final_variants(self.catalog)}
+  old={**final,'/usr/lib/libObj.so':'55b4894471fdb09f87a1a1783b07875b',
+       '/usr/lib/CautionConfig.so':'a650ac6b52176ca20f8356f0f425f352'}
+  upgrades=zv1_ftp.select(self.catalog,old)
+  self.assertEqual({v['writer'] for v in upgrades},{'ftp_edit_upgrade.elf','menu_wifi_upgrade.elf'})
+  self.assertEqual({v['target']:v['candidate_md5'] for v in upgrades},
+                   {'/usr/lib/libObj.so':'84289bb4c573d638ee4a016031db8272',
+                    '/usr/lib/CautionConfig.so':'f766ec965e65c40bdfc45c161477b16a'})
+  for installed in (old,final):
+   plan=restore.restore_plan(self.catalog,installed)
+   self.assertEqual({v['target']:v['candidate_md5'] for v in plan},installed)
+   self.assertEqual({v['target']:v['original_sha256'] for v in plan},
+                    {v['target']:v['original_sha256'] for v in restore.stock_variants(self.catalog)})
  def test_previous_install_upgrades_only_dns_ui(self):
   final={v['target']:v['candidate_md5'] for v in self.catalog['variants']}
   old=next(v for v in self.catalog['legacy_restore_variants'] if v['target']=='/usr/lib/viewUnified4.so')

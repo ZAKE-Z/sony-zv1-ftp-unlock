@@ -4,8 +4,13 @@ English | [简体中文](README.zh-CN.md)
 
 Unlocks FTP on a Sony ZV-1 by replacing **View on TV** and applying initialization, transfer, menu and icon patches. A separate script writes FTP1–FTP9 from JSON.
 
-**Experimental, tested on one owner's camera only. There is currently no proven way to return every setting and file to a perfectly untouched factory state. Firmware reinstall, camera initialization and this project's restore operation can each leave detectable changes. Use with care and only if you accept that limitation.** Supported firmware: `29114_04.2021031701`. Earlier revisions connected and transferred photos successfully; the latest menu/input changes and the refactored install/restore/version workflows do not have complete on-camera validation. See [known issues](docs/KNOWN_ISSUES.md).
+**Experimental, tested on one owner's camera only. There is currently no proven way to return every setting and file to a perfectly untouched factory state. Firmware reinstall, camera initialization and this project's restore operation can each leave detectable changes. Use with care and only if you accept that limitation.** Supported firmware: `29114_04.2021031701`. Earlier revisions connected and transferred photos successfully; the owner confirmed the IP/port fix. The new install/restore/version workflows have not all been validated on camera. See [known issues](docs/KNOWN_ISSUES.md).
 
+## FTP input fix and simplified menu
+
+The FTP client now initializes before IP/port validation. This fixes the system error on first edit without a prior connection attempt. FTP defaults to Wi-Fi; the connection-type row is hidden and cursor bounds follow the shorter menu.
+
+**Upgrading:** Keep the dependencies extracted in step 1 and rerun step 2. This preserves existing server settings and installs no preset profiles. Step 3 is optional for bulk configuration.
 
 ## DNS repair (2026-10-17)
 
@@ -40,17 +45,17 @@ Python implementations live under `scripts/`; root CMD entries call them. No pri
 
 Read-only checks: step 2 `--validate` checks local patch resources, `--check` checks camera firmware, and `--verify` checks installed FTP firmware. Step 3 `--validate` checks `ftp_config.json` and its helper without accessing the camera; `--check` verifies the installed firmware, and `--verify` checks stored FTP profiles. Steps 4 and 5 support `--check`. `--help` never accesses a camera. Step 3 accepts `--config PATH` for a different JSON file.
 
-The tool does not enable FTP or alter Wi-Fi/USB settings. The wired/wireless option remains selectable; ZV-1 wired FTP has not been validated. Load/save configuration and duplicate auto-transfer menu entries are removed in the final menu patch. Earlier user feedback confirmed photo transfer and the FTP icon following DISP **No Disp. Info.**.
+The tool does not enable FTP or alter Wi-Fi/USB settings. FTP defaults to Wi-Fi and hides the connection-type selector. Load/save configuration and duplicate auto-transfer menu entries are removed in the final menu patch. Earlier user feedback confirmed photo transfer and the FTP icon following DISP **No Disp. Info.**.
 
 ## Restore and reported version
 
-`en_4_restore.py` restores the four known modified system files to their stock byte spans and removes the four hash-matched added dependencies. It rejects unknown/older intermediate modified states. FTP profiles, credentials, switches and cache are reset; Wi-Fi/USB settings are preserved; it is **not a factory settings reset**. Files are backed up and checked before writing, then read back and rebooted. The new restore path has offline checks but has not been tested on a camera. A lost USB channel or power loss can leave a partial operation; inspect the saved report.
+`en_4_restore.py` restores the four known modified system files to their stock byte spans and removes the five hash-matched added dependencies. It rejects unknown/older intermediate modified states. FTP profiles, credentials, switches and cache are reset; Wi-Fi/USB settings are preserved; it is **not a factory settings reset**. Files are backed up and checked before writing, then read back and rebooted. The new restore path has offline checks but has not been tested on a camera. A lost USB channel or power loss can leave a partial operation; inspect the saved report.
 
 `en_5_set_firmware_version.py` only changes `/setting/updater/dat4` from a recognized 2.00/2.01 record to 2.00. It does not downgrade, reinstall firmware or remove patches. Possible recovery routes include step 4, in-camera initialization, and changing the reported version before a separate official reinstall of 2.01. They may be combined, but even an official reinstall may leave changes or traces. None guarantees a return to a completely untouched factory state. This project does not run the official updater or camera initialization. The version script has not been verified live; it checks firmware identity, record length and readback, and saves originals.
 
 ## Known limitations and privacy
 
-After FTP is first enabled, entering or confirming the server IP address and port on the camera may fail. The latest owner test found a workaround: attempt to connect to an FTP server once. Even if that connection attempt fails, the IP address can then be edited on the camera. The reason is not yet understood; further input-page patching is deferred. If entry remains unusable, edit `ftp_config.json` and run step 3 to write the server address and port. In-camera username and password entry worked in earlier tests. Keep other camera modification programs closed.
+To configure all nine servers at once, use `ftp_config.json` and step 3. Keep other camera modification programs closed.
 
 `logs/` contains original firmware and private settings; never upload it. Downloaded EXEs and locally generated Sony libraries are Git-ignored. No Sony firmware/library binary, Python runtime, personal configuration or old reverse-engineering dump is included in the rebuilt repository.
 

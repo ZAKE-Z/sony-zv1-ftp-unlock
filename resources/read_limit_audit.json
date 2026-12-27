@@ -17,20 +17,27 @@
       "libInfraFtpClient.so": 130988,
       "libcurl.so.4": 364820,
       "libssh2.so.1": 114004,
-      "libInfraCertificate.so": 12420
+      "libInfraCertificate.so": 12420,
+      "libnss_dns.so.2": 22192
     }
   },
   "patch_helpers": {
     "limit": "actual helper size + 1024",
     "actual_sizes": {
-      "auto_obj_native.elf": 4164,
+      "auto_obj_native_wifi.elf": 5040,
       "auto_view_native.elf": 3424,
-      "menu_native.elf": 4852,
-      "menu_tvonly.elf": 4708,
-      "menu_a581.elf": 4708,
-      "menu_reader.elf": 4212,
-      "menu_owned.elf": 3552,
-      "bounded_input.elf": 4660
+      "menu_native_wifi.elf": 5040,
+      "menu_tvonly_wifi.elf": 5040,
+      "menu_a581_wifi.elf": 5040,
+      "menu_reader_wifi.elf": 5040,
+      "menu_owned_wifi.elf": 5040,
+      "bounded_input_dns.elf": 4676,
+      "dns_ui.elf": 3504,
+      "ftp_edit_upgrade.elf": 5040,
+      "menu_wifi_upgrade.elf": 5040,
+      "bounded_input.elf": 4660,
+      "auto_obj_native.elf": 4164,
+      "menu_native.elf": 4852
     }
   },
   "config_cipher": {

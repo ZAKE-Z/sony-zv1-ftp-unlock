@@ -9,9 +9,9 @@
       "name": "auto_obj_native",
       "target": "/usr/lib/libObj.so",
       "original_sha256": "49fd771830f5efc27d79ebef965eeadf68dad6fcae4b22710ed7b4af1350068d",
-      "candidate_sha256": "6f054bbb183667b462ad544aa16cd01436dbaf804b174f40d24c00cf87f86f11",
+      "candidate_sha256": "6610be120bee0ac521aab32b1bdd56bfab8e63430552045b67abbeea206dbb8c",
       "original_md5": "02a18143b45aca4693ea1271d1cc9923",
-      "candidate_md5": "55b4894471fdb09f87a1a1783b07875b",
+      "candidate_md5": "84289bb4c573d638ee4a016031db8272",
       "patches": [
         {
           "offset": "0x2fcc88",
@@ -48,10 +48,34 @@
           "old": "146bf17f",
           "new": "0b849780",
           "role": "Known working FTP restoration"
+        },
+        {
+          "offset": "0x59482a",
+          "old": "f97f",
+          "new": "0121",
+          "role": "Use Wi-Fi for FTP"
+        },
+        {
+          "offset": "0x5961b2",
+          "old": "397f",
+          "new": "0121",
+          "role": "Use Wi-Fi for FTP"
+        },
+        {
+          "offset": "0x59484c",
+          "old": "0225",
+          "new": "0125",
+          "role": "Use Wi-Fi for FTP"
+        },
+        {
+          "offset": "0x30833e",
+          "old": "31211b6805f02ffe",
+          "new": "2046f4f7a2fc10b9",
+          "role": "Initialize FTP clients before input validation"
         }
       ],
-      "writer": "auto_obj_native.elf",
-      "writer_sha256": "92f6e6f2e2e91290954ef9487104d25203ee54c70c4dcf460c7332669618ec9a"
+      "writer": "auto_obj_native_wifi.elf",
+      "writer_sha256": "30f9343a58859ecb78116a6bb896a94f26b4228e493ff8d825bc59f21e1c2307"
     },
     {
       "name": "auto_view_native",
@@ -74,9 +98,9 @@
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "5b0152c3c936a26b2638023916bc739e2ec54804240296fe8f16af36d22cd11a",
-      "candidate_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
       "original_md5": "dbc1847e52f344e7e103f711f5939eac",
-      "candidate_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
       "patches": [
         {
           "offset": "0xabc0ca",
@@ -105,7 +129,7 @@
         {
           "offset": "0xcaf350",
           "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
-          "new": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
           "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
         },
         {
@@ -218,15 +242,15 @@
         }
       ],
       "name": "unified_menu_native_native",
-      "writer": "menu_native.elf",
-      "writer_sha256": "4092a4996d78e5716d751685dc2620c4c947813821d25a377266a9a92e5cf25d"
+      "writer": "menu_native_wifi.elf",
+      "writer_sha256": "551d3e8fc2eb9842c61adeb590749b19327fc86fee34cbf0701d515cde5a6a97"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "85898042753c1865df5a82a1a83694965f1cd1a60059103060870cfa3817e92a",
-      "candidate_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
       "original_md5": "efd4bd7be4e46a35c0b8a33429e5973b",
-      "candidate_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
       "patches": [
         {
           "offset": "0xabc0ca",
@@ -255,7 +279,7 @@
         {
           "offset": "0xcaf350",
           "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
-          "new": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
           "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
         },
         {
@@ -326,15 +350,15 @@
         }
       ],
       "name": "unified_menu_tvonly_native",
-      "writer": "menu_tvonly.elf",
-      "writer_sha256": "0a4b2ce65e689c293c284740837b1811f8774f21e06db608344912eb30706b7c"
+      "writer": "menu_tvonly_wifi.elf",
+      "writer_sha256": "33ea2382ae1f2a0f968b9e467e5d3767ec5e672deb0d35b81894a916b443b667"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "258b60f0ce8033b38028ffd3bbbac42c61914731f98952bdcd12556d84b3a094",
-      "candidate_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
       "original_md5": "a58170c7fb6ab7ae2c1dba1dd198eaf9",
-      "candidate_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
       "patches": [
         {
           "offset": "0xabc0ca",
@@ -363,7 +387,7 @@
         {
           "offset": "0xcaf350",
           "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d0542b09d10c4be3586b600c4b08e00c4be3586b600b",
-          "new": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
           "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
         },
         {
@@ -434,15 +458,15 @@
         }
       ],
       "name": "unified_menu_a581_native",
-      "writer": "menu_a581.elf",
-      "writer_sha256": "f1a6c15560f6a66e2b8e940761e61358a8cc2ac03551dceeeeb2a69998d96dd8"
+      "writer": "menu_a581_wifi.elf",
+      "writer_sha256": "9db052694998b50d68bef616704747ba820d35677e9f09ec9c64dd792c9a8ba0"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "2981dc9f05ff526c52b30d298f68714403acff5108feee60564fa8358d9c1951",
-      "candidate_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
       "original_md5": "ba5f61fff17e5ce201d53dccca5725bf",
-      "candidate_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
       "patches": [
         {
           "offset": "0xabc0cc",
@@ -453,7 +477,7 @@
         {
           "offset": "0xcaf360",
           "old": "034b7b440b60032010600120704700bfc6913000d0f800c00e4b7b449c4501d1fff7eebf0c4b7b449c4501d100f062b80a4b7b449c4501d100f0cab8436833b18068002803dd0b601060012070470020704700bf5a002600e6fc2500eae025",
-          "new": "43684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c4b7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
+          "new": "43684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c4b7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
           "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
         },
         {
@@ -491,29 +515,41 @@
           "old": "bf00bf",
           "new": "207047",
           "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf350",
+          "old": "024b7b444360032383607047d6913000",
+          "new": "024b7b444360022383607047ce913000",
+          "role": "Hide FTP connection type and align row count"
         }
       ],
       "name": "unified_menu_reader_native",
-      "writer": "menu_reader.elf",
-      "writer_sha256": "fc69217758958df77d39a31f8aa57d4df6f8d8fd8f3fd03ce6b1ecb8fb394eb8"
+      "writer": "menu_reader_wifi.elf",
+      "writer_sha256": "ec7a11f1b1a83d5ec0b9108fb7179668703ec569d7c5ec435b12ac1a2fb90d69"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "a216f0e47c5b7f6a8c2a7d5e6140bcd0ec112e22a7c47af60055c3cea0d7f377",
-      "candidate_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
       "original_md5": "67fc8756df5c07f45dd4a18d088933b6",
-      "candidate_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
       "patches": [
         {
           "offset": "0xcaf52c",
           "old": "ee8c",
           "new": "5285",
           "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf350",
+          "old": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "role": "Hide FTP connection type and align row count"
         }
       ],
       "name": "unified_menu_owned_native",
-      "writer": "menu_owned.elf",
-      "writer_sha256": "b9c6ed62be32fd083ca663dd1906b9d045e35886841213fb75b4916a4cef4ccf"
+      "writer": "menu_owned_wifi.elf",
+      "writer_sha256": "24d6290f058a0b95660e8bb9cf5501ae35d54f841595ad50dc6d934aa4a2c808"
     },
     {
       "target": "/usr/lib/viewUnified4.so",
@@ -562,6 +598,60 @@
           "role": "Enable the native access-point DNS display, editing, save and navigation branches"
         }
       ]
+    },
+    {
+      "name": "ftp_edit_upgrade",
+      "target": "/usr/lib/libObj.so",
+      "original_sha256": "6f054bbb183667b462ad544aa16cd01436dbaf804b174f40d24c00cf87f86f11",
+      "candidate_sha256": "6610be120bee0ac521aab32b1bdd56bfab8e63430552045b67abbeea206dbb8c",
+      "original_md5": "55b4894471fdb09f87a1a1783b07875b",
+      "candidate_md5": "84289bb4c573d638ee4a016031db8272",
+      "patches": [
+        {
+          "offset": "0x59482a",
+          "old": "f97f",
+          "new": "0121",
+          "role": "Use Wi-Fi for FTP"
+        },
+        {
+          "offset": "0x5961b2",
+          "old": "397f",
+          "new": "0121",
+          "role": "Use Wi-Fi for FTP"
+        },
+        {
+          "offset": "0x59484c",
+          "old": "0225",
+          "new": "0125",
+          "role": "Use Wi-Fi for FTP"
+        },
+        {
+          "offset": "0x30833e",
+          "old": "31211b6805f02ffe",
+          "new": "2046f4f7a2fc10b9",
+          "role": "Initialize FTP clients before input validation"
+        }
+      ],
+      "writer": "ftp_edit_upgrade.elf",
+      "writer_sha256": "9b06af90ef9902bdb180f0b3e94dfde39dbda814ea74cb500e24c11e7909586b"
+    },
+    {
+      "target": "/usr/lib/CautionConfig.so",
+      "original_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "original_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "patches": [
+        {
+          "offset": "0xcaf350",
+          "old": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "role": "Hide FTP connection type and align row count"
+        }
+      ],
+      "name": "menu_wifi_upgrade",
+      "writer": "menu_wifi_upgrade.elf",
+      "writer_sha256": "0811b0692bc1d906c2139e9e3634a6636d17b26a3eb7877fa3c1f2b95a4977ea"
     }
   ],
   "libraries": {
@@ -709,7 +799,7 @@
   },
   "ftp_reset": {
     "file": "resources/ftp_reset_defaults.json",
-    "sha256": "12235d5aaa982d4126f964f0efa2fe39fd4d0bddef919168805468d6c8306a5c",
+    "sha256": "f5f1b389b7c8aed114ce5cdaeba5e941965516fc4237cf66fc6f62d5575e7f6b",
     "scope": "FTP category and known global defaults; no whole Backup.bin or Wi-Fi/USB reset"
   },
   "legacy_restore_variants": [
@@ -736,6 +826,204 @@
       "name": "bounded_input_native",
       "writer": "bounded_input.elf",
       "writer_sha256": "54981ba0582234a334a007c947eca09d4760f355a016d8a96d74127b7cf67bb8"
+    },
+    {
+      "name": "auto_obj_native_legacy",
+      "target": "/usr/lib/libObj.so",
+      "original_sha256": "49fd771830f5efc27d79ebef965eeadf68dad6fcae4b22710ed7b4af1350068d",
+      "candidate_sha256": "6f054bbb183667b462ad544aa16cd01436dbaf804b174f40d24c00cf87f86f11",
+      "original_md5": "02a18143b45aca4693ea1271d1cc9923",
+      "candidate_md5": "55b4894471fdb09f87a1a1783b07875b",
+      "patches": [
+        {
+          "offset": "0x2fcc88",
+          "old": "f0",
+          "new": "b0",
+          "role": "Known working FTP restoration"
+        },
+        {
+          "offset": "0x2fcc8a",
+          "old": "04",
+          "new": "6f",
+          "role": "Known working FTP restoration"
+        },
+        {
+          "offset": "0x2fcc8c",
+          "old": "6d4885b000af78440e466c4dccf634ffccf62bff012c7d4402dc694878447ae07668132267483146784411f6faea002876d0654831461222784411f6f2ea002870d0624831461322784411f6eaea00286ad05f4831461322784411f6e2ea002864d05c4831461122784411f6daea00285ed0594831461422784411f6d2ea002858d0",
+          "new": "0446b0f5805f29d3e56c3db3eb6a2bb1ab6a5bb9e06c0368db689847ab6aebb9284603689b689847002819d1656dadb1eb6a3bb1ab6a0bb12b6c6bb928460368db689847ab6a4bb92b6c3bb9284603689b689847002803d10020b0bd0120b0bd0546606d20b1c36a13b10368db689847e06c20b1c36a13b10368db6898472846b0bd",
+          "role": "Known working FTP restoration"
+        },
+        {
+          "offset": "0x304460",
+          "old": "75d123",
+          "new": "00bf58",
+          "role": "Known working FTP restoration"
+        },
+        {
+          "offset": "0x304464",
+          "old": "712031214ff42472302609f099fd",
+          "new": "f8f710fc002871d1002c6ed13026",
+          "role": "Known working FTP restoration"
+        },
+        {
+          "offset": "0x12fcb50",
+          "old": "146bf17f",
+          "new": "0b849780",
+          "role": "Known working FTP restoration"
+        }
+      ],
+      "writer": "auto_obj_native.elf",
+      "writer_sha256": "92f6e6f2e2e91290954ef9487104d25203ee54c70c4dcf460c7332669618ec9a"
+    },
+    {
+      "target": "/usr/lib/CautionConfig.so",
+      "original_sha256": "5b0152c3c936a26b2638023916bc739e2ec54804240296fe8f16af36d22cd11a",
+      "candidate_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
+      "original_md5": "dbc1847e52f344e7e103f711f5939eac",
+      "candidate_md5": "a650ac6b52176ca20f8356f0f425f352",
+      "patches": [
+        {
+          "offset": "0xabc0ca",
+          "old": "436880b5",
+          "new": "f3f157b9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xabc0cf",
+          "old": "af33b18068",
+          "new": "bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xabc0d5",
+          "old": "2805dd0b601060012080bd184680bd",
+          "new": "bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xabc0e5",
+          "old": "2080bd",
+          "new": "bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf350",
+          "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
+          "new": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf38e",
+          "old": "03e00b4be3586b600b4be3581b68ab6007f10807bd46b0bd00bf1603070192022600a4290500d00a030054c40300e4f201",
+          "new": "7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf3c0",
+          "old": "d89701",
+          "new": "defc25",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf3c4",
+          "old": "78f102",
+          "new": "e2e025",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf444",
+          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f5d4eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd160307019e012600f8c803004c310100f489030008a1",
+          "new": "024b7b444360022383607047f294300043686bb1806800280add032801d1043302200228c8bf02200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf4a3",
+          "old": "00",
+          "new": "bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf520",
+          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f566eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd16030701c20026000cb6040098a00100d8b1",
+          "new": "024b7b4443600323836070475285300043684bb18068002806dd0328c8bf03200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf57b",
+          "old": "004c110300",
+          "new": "bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe422f4",
+          "old": "d5b3",
+          "new": "25a9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "d8b3",
+          "new": "3ba9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "02",
+          "new": "00",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f8",
+          "new": "f9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "20",
+          "new": "0e",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "01",
+          "new": "f9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "8b",
+          "new": "c2",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe67004",
+          "old": "088497",
+          "new": "b0b0b0",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe7b0f4",
+          "old": "7cb6fe7f",
+          "new": "b0b0b080",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe7b114",
+          "old": "98b6fe7f",
+          "new": "b0b0b080",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe7b134",
+          "old": "b4b6fe7f",
+          "new": "b0b0b080",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        }
+      ],
+      "name": "unified_menu_native_native_legacy",
+      "writer": "menu_native.elf",
+      "writer_sha256": "4092a4996d78e5716d751685dc2620c4c947813821d25a377266a9a92e5cf25d"
     }
   ],
   "dns_runtime": {

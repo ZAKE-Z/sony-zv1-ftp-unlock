@@ -4,8 +4,8 @@
 
 | File / scope | Purpose |
 | --- | --- |
-| CautionConfig.so | Opens FTP from the View on TV menu entry; unifies the menu and page count, removes duplicate items and the load/save configuration items |
-| libObj.so | Deferred-initialization fix for the FTP / certificate clients |
+| CautionConfig.so | Opens FTP from the View on TV menu entry; unifies the menu and page count, removes the connection selector, duplicate items and the load/save configuration items |
+| libObj.so | Initialize FTP / certificate clients before input validation; default FTP to Wi-Fi |
 | libInfraFtpClient.so | Verified donor build with photo buffer / transfer fixes |
 | libInfraCertificate.so, libcurl.so.4, libssh2.so.1 | Required dependencies added for the current implementation |
 | viewUnified2.so | The FTP icon follows the DISP display mode |

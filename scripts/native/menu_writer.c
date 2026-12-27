@@ -9,6 +9,9 @@ extern int open(const char*,int,...),close(int),fsync(int),strcmp(const char*,co
 extern long read(int,void*,unsigned),write(int,const void*,unsigned),lseek(int,long,int);
 int probe_init(void){return 0;}
 struct Patch{long offset;unsigned size;const unsigned char *old,*neu;};
+#ifdef PATCH_PLAN
+#include PATCH_PLAN
+#else
 static const unsigned char old0[]={67,104,128,181};
 static const unsigned char new0[]={243,241,87,185};
 static const unsigned char old1[]={175,51,177,128,104};
@@ -56,6 +59,7 @@ static const unsigned char new21[]={176,176,176,128};
 static const unsigned char old22[]={180,182,254,127};
 static const unsigned char new22[]={176,176,176,128};
 static const struct Patch plan[]={{0xabc0ca,4,old0,new0},{0xabc0cf,5,old1,new1},{0xabc0d5,15,old2,new2},{0xabc0e5,3,old3,new3},{0xcaf350,61,old4,new4},{0xcaf38e,49,old5,new5},{0xcaf3c0,3,old6,new6},{0xcaf3c4,3,old7,new7},{0xcaf444,94,old8,new8},{0xcaf4a3,1,old9,new9},{0xcaf520,90,old10,new10},{0xcaf57b,5,old11,new11},{0xe422f4,2,old12,new12},{0xe42300,2,old13,new13},{0xe4230c,1,old14,new14},{0xe42324,1,old15,new15},{0xe42328,1,old16,new16},{0xe42330,1,old17,new17},{0xe4233c,1,old18,new18},{0xe67004,3,old19,new19},{0xe7b0f4,4,old20,new20},{0xe7b114,4,old21,new21},{0xe7b134,4,old22,new22}};
+#endif
 static void say(const char*s){unsigned n=0;while(s[n])n++;write(1,s,n);}
 static int fetch(int fd,const struct Patch*p,unsigned char*b){return lseek(fd,p->offset,0)==p->offset && read(fd,b,p->size)==p->size;}
 static int store(int fd,const struct Patch*p,const unsigned char*b){return lseek(fd,p->offset,0)==p->offset && write(fd,b,p->size)==p->size;}

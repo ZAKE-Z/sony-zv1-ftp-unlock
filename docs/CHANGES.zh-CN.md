@@ -4,8 +4,8 @@
 
 | 文件／范围 | 目的 |
 | --- | --- |
-| CautionConfig.so | 从在电视上观看（View on TV）菜单入口打开 FTP；统一菜单与页数，移除重复项及加载／保存配置项 |
-| libObj.so | FTP／证书客户端延迟初始化修正 |
+| CautionConfig.so | 从在电视上观看（View on TV）菜单入口打开 FTP；统一菜单与页数，移除连接方式、重复项及加载／保存配置项 |
+| libObj.so | 在输入校验前初始化 FTP／证书客户端，FTP 默认使用 Wi-Fi |
 | libInfraFtpClient.so | 采用已核实的供体版本，含照片缓冲／传输修正 |
 | libInfraCertificate.so、libcurl.so.4、libssh2.so.1 | 为当前实现补齐必需依赖 |
 | viewUnified2.so | FTP 图标跟随 DISP 显示模式 |
