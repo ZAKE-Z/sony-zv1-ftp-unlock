@@ -4,11 +4,11 @@
 
 | File / scope | Purpose |
 | --- | --- |
-| CautionConfig.so | Opens FTP from the View on TV menu entry; unifies the menu and page count, removes the connection selector, duplicate items and the load/save configuration items |
+| CautionConfig.so | Restores stock View on TV properties; unifies the menu and page count, removes the connection selector, duplicate items and the load/save configuration items |
 | libObj.so | Initialize FTP / certificate clients before input validation; default FTP to Wi-Fi |
 | libInfraFtpClient.so | Verified donor build with photo buffer / transfer fixes |
 | libInfraCertificate.so, libcurl.so.4, libssh2.so.1 | Required dependencies added for the current implementation |
-| viewUnified2.so | The FTP icon follows the DISP display mode |
+| viewUnified2.so | Insert FTP before View on TV across three network pages. The FTP icon follows the DISP display mode |
 | libnss_dns.so.2 | Provide the missing NSS DNS backend used by getaddrinfo for FTP domains |
 | viewUnified4.so | Buffer protection for address/port commits (not a confirmed standalone fix); enable native Wi-Fi DNS display/edit/save/navigation |
 | FTP-related in-camera setting records | Nine slots updated from the configuration file; unspecified credentials and unrelated settings are preserved |

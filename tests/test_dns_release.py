@@ -18,15 +18,37 @@ class DnsReleaseTests(unittest.TestCase):
   old={**final,'/usr/lib/libObj.so':'55b4894471fdb09f87a1a1783b07875b',
        '/usr/lib/CautionConfig.so':'a650ac6b52176ca20f8356f0f425f352'}
   upgrades=zv1_ftp.select(self.catalog,old)
-  self.assertEqual({v['writer'] for v in upgrades},{'ftp_edit_upgrade.elf','menu_wifi_upgrade.elf'})
+  self.assertEqual({v['writer'] for v in upgrades},{'ftp_edit_upgrade.elf','tv_menu_wifi_upgrade.elf'})
   self.assertEqual({v['target']:v['candidate_md5'] for v in upgrades},
                    {'/usr/lib/libObj.so':'84289bb4c573d638ee4a016031db8272',
-                    '/usr/lib/CautionConfig.so':'f766ec965e65c40bdfc45c161477b16a'})
+                    '/usr/lib/CautionConfig.so':'756c2722d1e509920286cb667aebd80e'})
   for installed in (old,final):
    plan=restore.restore_plan(self.catalog,installed)
    self.assertEqual({v['target']:v['candidate_md5'] for v in plan},installed)
    self.assertEqual({v['target']:v['original_sha256'] for v in plan},
                     {v['target']:v['original_sha256'] for v in restore.stock_variants(self.catalog)})
+ def test_beta_rollback(self):
+  beta={v['target']:v['candidate_md5'] for v in zv1_ftp.final_variants(self.catalog)}
+  stable={**beta,'/usr/lib/CautionConfig.so':'f766ec965e65c40bdfc45c161477b16a',
+          '/usr/lib/viewUnified2.so':'cabbcc785a98a9c0d1fcf8f323b097c3'}
+  rollback=zv1_ftp.operation_catalog(SimpleNamespace(rollback_stable=True))
+  self.assertEqual(zv1_ftp.select(rollback,stable),[])
+  self.assertEqual(len(restore.restore_plan(self.catalog,stable)),4)
+  up={v['target']:v for v in zv1_ftp.select(self.catalog,stable)}
+  down={v['target']:v for v in zv1_ftp.select(rollback,beta)}
+  self.assertEqual(set(up),set(down))
+  self.assertEqual(sum(len(p['old'])//2 for v in up.values() for p in v['patches']),14)
+  for path,v in down.items():
+   self.assertEqual(v['candidate_md5'],stable[path])
+   self.assertEqual(v['candidate_sha256'],up[path]['original_sha256'])
+   self.assertEqual(v['original_sha256'],up[path]['candidate_sha256'])
+   self.assertEqual([(p['offset'],p['new'],p['old']) for p in v['patches']],
+                    [(p['offset'],p['old'],p['new']) for p in up[path]['patches']])
+   self.assertEqual(hashlib.sha256((ROOT/'assets'/v['writer']).read_bytes()).hexdigest(),v['writer_sha256'])
+   self.assertEqual(zv1_ftp.select(rollback,{**stable,path:beta[path]}),[v])
+  for row in restore.stock_variants(self.catalog):
+   with self.assertRaises(RuntimeError):
+    zv1_ftp.select(rollback,{**beta,row['target']:row['original_md5']})
  def test_previous_install_upgrades_only_dns_ui(self):
   final={v['target']:v['candidate_md5'] for v in self.catalog['variants']}
   old=next(v for v in self.catalog['legacy_restore_variants'] if v['target']=='/usr/lib/viewUnified4.so')

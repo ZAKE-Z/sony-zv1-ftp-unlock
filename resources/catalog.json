@@ -78,478 +78,652 @@
       "writer_sha256": "30f9343a58859ecb78116a6bb896a94f26b4228e493ff8d825bc59f21e1c2307"
     },
     {
-      "name": "auto_view_native",
+      "name": "tv_auto_view_native",
       "target": "/usr/lib/viewUnified2.so",
       "original_sha256": "6df626f5ea17970ddd48aeca52eeb924d119b22b8ed491ee643c907b033a840e",
-      "candidate_sha256": "44e67a527157c44a71f89aa526cbe09f248e3437a7a4326e2ab2e79e627f6e96",
+      "candidate_sha256": "7469ec6b467a6c8d430e644861ea36d8df13b82cda023e43f60d6f76ea9012c4",
       "original_md5": "14e51f30ec7286469c129fb2b3db741a",
-      "candidate_md5": "cabbcc785a98a9c0d1fcf8f323b097c3",
+      "candidate_md5": "8b15805d93222507082fc403441ae225",
       "patches": [
+        {
+          "offset": "0x2f25d0",
+          "old": "03",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f2e68",
+          "old": "3c",
+          "new": "44",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f3348",
+          "old": "02",
+          "new": "03",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f3d80",
+          "old": "34b8",
+          "new": "4477",
+          "role": "FTP and View on TV: network menu"
+        },
         {
           "offset": "0x791a84",
           "old": "03",
           "new": "07",
-          "role": "Known working FTP restoration"
+          "role": "FTP icon follows DISP"
         }
       ],
-      "writer": "auto_view_native.elf",
-      "writer_sha256": "230042f2e086c4fb62c269b34bf777eae3df07b8527d7b96b647c92e1d824ecb"
+      "writer": "tv_auto_view_native.elf",
+      "writer_sha256": "27b40d5c716704416feed24a3fba6d1483e7de887cacaa1dce2949f946382a36"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "5b0152c3c936a26b2638023916bc739e2ec54804240296fe8f16af36d22cd11a",
-      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
       "original_md5": "dbc1847e52f344e7e103f711f5939eac",
-      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
       "patches": [
         {
           "offset": "0xabc0ca",
           "old": "436880b5",
           "new": "f3f157b9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xabc0cf",
           "old": "af33b18068",
           "new": "bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xabc0d5",
           "old": "2805dd0b601060012080bd184680bd",
           "new": "bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xabc0e5",
           "old": "2080bd",
           "new": "bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf350",
           "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
           "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf38e",
           "old": "03e00b4be3586b600b4be3581b68ab6007f10807bd46b0bd00bf1603070192022600a4290500d00a030054c40300e4f201",
           "new": "7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf3c0",
           "old": "d89701",
           "new": "defc25",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf3c4",
           "old": "78f102",
           "new": "e2e025",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf444",
           "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f5d4eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd160307019e012600f8c803004c310100f489030008a1",
           "new": "024b7b444360022383607047f294300043686bb1806800280add032801d1043302200228c8bf02200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf4a3",
           "old": "00",
           "new": "bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf520",
           "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f566eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd16030701c20026000cb6040098a00100d8b1",
           "new": "024b7b4443600323836070475285300043684bb18068002806dd0328c8bf03200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf57b",
           "old": "004c110300",
           "new": "bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe422f4",
-          "old": "d5b3",
-          "new": "25a9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe42300",
-          "old": "d8b3",
-          "new": "3ba9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe4230c",
-          "old": "02",
-          "new": "00",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe42324",
-          "old": "f8",
-          "new": "f9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe42328",
-          "old": "20",
-          "new": "0e",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe42330",
-          "old": "01",
-          "new": "f9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe4233c",
-          "old": "8b",
-          "new": "c2",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe67004",
           "old": "088497",
           "new": "b0b0b0",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe7b0f4",
           "old": "7cb6fe7f",
           "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe7b114",
           "old": "98b6fe7f",
           "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe7b134",
           "old": "b4b6fe7f",
           "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         }
       ],
-      "name": "unified_menu_native_native",
-      "writer": "menu_native_wifi.elf",
-      "writer_sha256": "551d3e8fc2eb9842c61adeb590749b19327fc86fee34cbf0701d515cde5a6a97"
-    },
-    {
-      "target": "/usr/lib/CautionConfig.so",
-      "original_sha256": "85898042753c1865df5a82a1a83694965f1cd1a60059103060870cfa3817e92a",
-      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
-      "original_md5": "efd4bd7be4e46a35c0b8a33429e5973b",
-      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
-      "patches": [
-        {
-          "offset": "0xabc0ca",
-          "old": "436880b5",
-          "new": "f3f157b9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xabc0cf",
-          "old": "af33b18068",
-          "new": "bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xabc0d5",
-          "old": "2805dd0b601060012080bd184680bd",
-          "new": "bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xabc0e5",
-          "old": "2080bd",
-          "new": "bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf350",
-          "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
-          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf38e",
-          "old": "03e00b4be3586b600b4be3581b68ab6007f10807bd46b0bd00bf1603070192022600a4290500d00a030054c40300e4f201",
-          "new": "7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf3c0",
-          "old": "d89701",
-          "new": "defc25",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf3c4",
-          "old": "78f102",
-          "new": "e2e025",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf444",
-          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f5d4eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd160307019e012600f8c803004c310100f489030008a1",
-          "new": "024b7b444360022383607047f294300043686bb1806800280add032801d1043302200228c8bf02200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf4a3",
-          "old": "00",
-          "new": "bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf520",
-          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f566eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd16030701c20026000cb6040098a00100d8b1",
-          "new": "024b7b4443600323836070475285300043684bb18068002806dd0328c8bf03200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xcaf57b",
-          "old": "004c110300",
-          "new": "bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe67004",
-          "old": "088497",
-          "new": "b0b0b0",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe7b0f4",
-          "old": "7cb6fe7f",
-          "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe7b114",
-          "old": "98b6fe7f",
-          "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        },
-        {
-          "offset": "0xe7b134",
-          "old": "b4b6fe7f",
-          "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
-        }
-      ],
-      "name": "unified_menu_tvonly_native",
-      "writer": "menu_tvonly_wifi.elf",
+      "name": "tv_menu_native_wifi",
+      "writer": "tv_menu_native_wifi.elf",
       "writer_sha256": "33ea2382ae1f2a0f968b9e467e5d3767ec5e672deb0d35b81894a916b443b667"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
-      "original_sha256": "258b60f0ce8033b38028ffd3bbbac42c61914731f98952bdcd12556d84b3a094",
-      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
-      "original_md5": "a58170c7fb6ab7ae2c1dba1dd198eaf9",
-      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "original_sha256": "85898042753c1865df5a82a1a83694965f1cd1a60059103060870cfa3817e92a",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
+      "original_md5": "efd4bd7be4e46a35c0b8a33429e5973b",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
       "patches": [
         {
           "offset": "0xabc0ca",
           "old": "436880b5",
           "new": "f3f157b9",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xabc0cf",
           "old": "af33b18068",
           "new": "bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xabc0d5",
           "old": "2805dd0b601060012080bd184680bd",
           "new": "bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xabc0e5",
           "old": "2080bd",
           "new": "bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf350",
+          "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf38e",
+          "old": "03e00b4be3586b600b4be3581b68ab6007f10807bd46b0bd00bf1603070192022600a4290500d00a030054c40300e4f201",
+          "new": "7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf3c0",
+          "old": "d89701",
+          "new": "defc25",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf3c4",
+          "old": "78f102",
+          "new": "e2e025",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf444",
+          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f5d4eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd160307019e012600f8c803004c310100f489030008a1",
+          "new": "024b7b444360022383607047f294300043686bb1806800280add032801d1043302200228c8bf02200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf4a3",
+          "old": "00",
+          "new": "bf",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf520",
+          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f566eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd16030701c20026000cb6040098a00100d8b1",
+          "new": "024b7b4443600323836070475285300043684bb18068002806dd0328c8bf03200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf57b",
+          "old": "004c110300",
+          "new": "bf00bf00bf",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe422f4",
+          "old": "25a9",
+          "new": "d5b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "3ba9",
+          "new": "d8b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "00",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f9",
+          "new": "f8",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "0e",
+          "new": "20",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "f9",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "c2",
+          "new": "8b",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe67004",
+          "old": "088497",
+          "new": "b0b0b0",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe7b0f4",
+          "old": "7cb6fe7f",
+          "new": "b0b0b080",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe7b114",
+          "old": "98b6fe7f",
+          "new": "b0b0b080",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe7b134",
+          "old": "b4b6fe7f",
+          "new": "b0b0b080",
+          "role": "FTP and View on TV: network menu"
+        }
+      ],
+      "name": "tv_menu_tvonly_wifi",
+      "writer": "tv_menu_tvonly_wifi.elf",
+      "writer_sha256": "0a366bf355dff909a100a643aba9b569a5a541c019287e18e3f3a8779cb0ae04"
+    },
+    {
+      "target": "/usr/lib/CautionConfig.so",
+      "original_sha256": "258b60f0ce8033b38028ffd3bbbac42c61914731f98952bdcd12556d84b3a094",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
+      "original_md5": "a58170c7fb6ab7ae2c1dba1dd198eaf9",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
+      "patches": [
+        {
+          "offset": "0xabc0ca",
+          "old": "436880b5",
+          "new": "f3f157b9",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xabc0cf",
+          "old": "af33b18068",
+          "new": "bf00bf00bf",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xabc0d5",
+          "old": "2805dd0b601060012080bd184680bd",
+          "new": "bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xabc0e5",
+          "old": "2080bd",
+          "new": "bf00bf",
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf350",
           "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d0542b09d10c4be3586b600c4b08e00c4be3586b600b",
           "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf38e",
           "old": "03e00b4be3586b600b4be3581b68ab6007f10807bd46b0bd00bf1603070192022600a4290500d00a030054c40300e4f201",
           "new": "7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf3c0",
           "old": "d89701",
           "new": "defc25",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf3c4",
           "old": "78f102",
           "new": "e2e025",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf444",
           "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f5d4eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd160307019e012600f8c803004c310100f489030008a1",
           "new": "024b7b444360022383607047f294300043686bb1806800280add032801d1043302200228c8bf02200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf4a3",
           "old": "00",
           "new": "bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf520",
           "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f566eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd16030701c20026000cb6040098a00100d8b1",
           "new": "024b7b4443600323836070475285300043684bb18068002806dd0328c8bf03200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf57b",
           "old": "004c110300",
           "new": "bf00bf00bf",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe422f4",
+          "old": "25a9",
+          "new": "d5b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "3ba9",
+          "new": "d8b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "00",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f9",
+          "new": "f8",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "0e",
+          "new": "20",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "f9",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "c2",
+          "new": "8b",
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe67004",
           "old": "088497",
           "new": "b0b0b0",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe7b0f4",
           "old": "7cb6fe7f",
           "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe7b114",
           "old": "98b6fe7f",
           "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xe7b134",
           "old": "b4b6fe7f",
           "new": "b0b0b080",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         }
       ],
-      "name": "unified_menu_a581_native",
-      "writer": "menu_a581_wifi.elf",
-      "writer_sha256": "9db052694998b50d68bef616704747ba820d35677e9f09ec9c64dd792c9a8ba0"
+      "name": "tv_menu_a581_wifi",
+      "writer": "tv_menu_a581_wifi.elf",
+      "writer_sha256": "ff38ebd26e7ef3d8b240fb6dbcce4742a3b680c7cd6d0f9ff568490356041f4c"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "2981dc9f05ff526c52b30d298f68714403acff5108feee60564fa8358d9c1951",
-      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
       "original_md5": "ba5f61fff17e5ce201d53dccca5725bf",
-      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
       "patches": [
         {
           "offset": "0xabc0cc",
           "old": "53",
           "new": "57",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf356",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf35c",
+          "old": "d6",
+          "new": "ce",
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf360",
           "old": "034b7b440b60032010600120704700bfc6913000d0f800c00e4b7b449c4501d1fff7eebf0c4b7b449c4501d100f062b80a4b7b449c4501d100f0cab8436833b18068002803dd0b601060012070470020704700bf5a002600e6fc2500eae025",
           "new": "43684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c4b7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf3c0",
           "old": "00bf00bf00bf00bf",
           "new": "defc2500e2e02500",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf454",
           "old": "034b7b440b60022010600120704700bfe294300000",
           "new": "43686bb1806800280add032801d1043302200228c8",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf46a",
           "old": "00bf00bf00bf00bf00bf",
           "new": "02200b60106001207047",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf475",
           "old": "bf00bf",
           "new": "207047",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf530",
           "old": "034b7b440b60032010600120704700bf4285300000bf00bf",
           "new": "43684bb18068002806dd0328c8bf03200b60106001207047",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
           "offset": "0xcaf549",
           "old": "bf00bf",
           "new": "207047",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
-          "offset": "0xcaf350",
-          "old": "024b7b444360032383607047d6913000",
-          "new": "024b7b444360022383607047ce913000",
-          "role": "Hide FTP connection type and align row count"
+          "offset": "0xe422f4",
+          "old": "25a9",
+          "new": "d5b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "3ba9",
+          "new": "d8b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "00",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f9",
+          "new": "f8",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "0e",
+          "new": "20",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "f9",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "c2",
+          "new": "8b",
+          "role": "FTP and View on TV: network menu"
         }
       ],
-      "name": "unified_menu_reader_native",
-      "writer": "menu_reader_wifi.elf",
-      "writer_sha256": "ec7a11f1b1a83d5ec0b9108fb7179668703ec569d7c5ec435b12ac1a2fb90d69"
+      "name": "tv_menu_reader_wifi",
+      "writer": "tv_menu_reader_wifi.elf",
+      "writer_sha256": "f10b9520b8213116eea873d8c7503f7787e94af92939fc543fbe3524a5305935"
     },
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "a216f0e47c5b7f6a8c2a7d5e6140bcd0ec112e22a7c47af60055c3cea0d7f377",
-      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
       "original_md5": "67fc8756df5c07f45dd4a18d088933b6",
-      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
       "patches": [
+        {
+          "offset": "0xcaf356",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf35c",
+          "old": "d6",
+          "new": "ce",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf36a",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf36e",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
         {
           "offset": "0xcaf52c",
           "old": "ee8c",
           "new": "5285",
-          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+          "role": "FTP and View on TV: network menu"
         },
         {
-          "offset": "0xcaf350",
-          "old": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "role": "Hide FTP connection type and align row count"
+          "offset": "0xe422f4",
+          "old": "25a9",
+          "new": "d5b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "3ba9",
+          "new": "d8b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "00",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f9",
+          "new": "f8",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "0e",
+          "new": "20",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "f9",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "c2",
+          "new": "8b",
+          "role": "FTP and View on TV: network menu"
         }
       ],
-      "name": "unified_menu_owned_native",
-      "writer": "menu_owned_wifi.elf",
-      "writer_sha256": "24d6290f058a0b95660e8bb9cf5501ae35d54f841595ad50dc6d934aa4a2c808"
+      "name": "tv_menu_owned_wifi",
+      "writer": "tv_menu_owned_wifi.elf",
+      "writer_sha256": "30e8489f5cea93bbb63a929b75b126b2766feb4c1c2010911eae6c6595cef5b7"
     },
     {
       "target": "/usr/lib/viewUnified4.so",
@@ -638,20 +812,170 @@
     {
       "target": "/usr/lib/CautionConfig.so",
       "original_sha256": "6a38e62d6a7e13727d70dc766760d7d28e6a89eda3ca3471d4d019d3844e24bf",
-      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
       "original_md5": "a650ac6b52176ca20f8356f0f425f352",
-      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
       "patches": [
         {
-          "offset": "0xcaf350",
-          "old": "024b7b444360032383607047d691300043684bb18068002806dd0328c8bf03200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
-          "role": "Hide FTP connection type and align row count"
+          "offset": "0xcaf356",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf35c",
+          "old": "d6",
+          "new": "ce",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf36a",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xcaf36e",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe422f4",
+          "old": "25a9",
+          "new": "d5b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "3ba9",
+          "new": "d8b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "00",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f9",
+          "new": "f8",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "0e",
+          "new": "20",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "f9",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "c2",
+          "new": "8b",
+          "role": "FTP and View on TV: network menu"
         }
       ],
-      "name": "menu_wifi_upgrade",
-      "writer": "menu_wifi_upgrade.elf",
-      "writer_sha256": "0811b0692bc1d906c2139e9e3634a6636d17b26a3eb7877fa3c1f2b95a4977ea"
+      "name": "tv_menu_wifi_upgrade",
+      "writer": "tv_menu_wifi_upgrade.elf",
+      "writer_sha256": "73483da51d027e6ca49b5d3da0856c379eefc40ded3fe74625446396386ebbb6"
+    },
+    {
+      "name": "tv_view_stable",
+      "target": "/usr/lib/viewUnified2.so",
+      "original_sha256": "44e67a527157c44a71f89aa526cbe09f248e3437a7a4326e2ab2e79e627f6e96",
+      "candidate_sha256": "7469ec6b467a6c8d430e644861ea36d8df13b82cda023e43f60d6f76ea9012c4",
+      "original_md5": "cabbcc785a98a9c0d1fcf8f323b097c3",
+      "candidate_md5": "8b15805d93222507082fc403441ae225",
+      "patches": [
+        {
+          "offset": "0x2f25d0",
+          "old": "03",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f2e68",
+          "old": "3c",
+          "new": "44",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f3348",
+          "old": "02",
+          "new": "03",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f3d80",
+          "old": "34b8",
+          "new": "4477",
+          "role": "FTP and View on TV: network menu"
+        }
+      ],
+      "writer": "tv_view_stable.elf",
+      "writer_sha256": "4ebf050302c82bc5ddd79fca8a202a0b29af5d0616bd279b94563836f91d60f4"
+    },
+    {
+      "target": "/usr/lib/CautionConfig.so",
+      "original_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "candidate_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
+      "original_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "candidate_md5": "756c2722d1e509920286cb667aebd80e",
+      "patches": [
+        {
+          "offset": "0xe422f4",
+          "old": "25a9",
+          "new": "d5b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "3ba9",
+          "new": "d8b3",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "00",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f9",
+          "new": "f8",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "0e",
+          "new": "20",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "f9",
+          "new": "01",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "c2",
+          "new": "8b",
+          "role": "FTP and View on TV: network menu"
+        }
+      ],
+      "name": "tv_menu_stable",
+      "writer": "tv_menu_stable.elf",
+      "writer_sha256": "9432531d3fa1531b2b9011f721d4ce18ae2910eee4daf0616c6cc1a875ad2554"
     }
   ],
   "libraries": {
@@ -1024,6 +1348,174 @@
       "name": "unified_menu_native_native_legacy",
       "writer": "menu_native.elf",
       "writer_sha256": "4092a4996d78e5716d751685dc2620c4c947813821d25a377266a9a92e5cf25d"
+    },
+    {
+      "name": "auto_view_native",
+      "target": "/usr/lib/viewUnified2.so",
+      "original_sha256": "6df626f5ea17970ddd48aeca52eeb924d119b22b8ed491ee643c907b033a840e",
+      "candidate_sha256": "44e67a527157c44a71f89aa526cbe09f248e3437a7a4326e2ab2e79e627f6e96",
+      "original_md5": "14e51f30ec7286469c129fb2b3db741a",
+      "candidate_md5": "cabbcc785a98a9c0d1fcf8f323b097c3",
+      "patches": [
+        {
+          "offset": "0x791a84",
+          "old": "03",
+          "new": "07",
+          "role": "Known working FTP restoration"
+        }
+      ],
+      "writer": "auto_view_native.elf",
+      "writer_sha256": "230042f2e086c4fb62c269b34bf777eae3df07b8527d7b96b647c92e1d824ecb"
+    },
+    {
+      "target": "/usr/lib/CautionConfig.so",
+      "original_sha256": "5b0152c3c936a26b2638023916bc739e2ec54804240296fe8f16af36d22cd11a",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "original_md5": "dbc1847e52f344e7e103f711f5939eac",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "patches": [
+        {
+          "offset": "0xabc0ca",
+          "old": "436880b5",
+          "new": "f3f157b9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xabc0cf",
+          "old": "af33b18068",
+          "new": "bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xabc0d5",
+          "old": "2805dd0b601060012080bd184680bd",
+          "new": "bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xabc0e5",
+          "old": "2080bd",
+          "new": "bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf350",
+          "old": "b0b582b000af07f10801144c0546002311487c4401f8013df5f54eecb8b9fb79502b08d0562b01d04c2b09d10c4be3586b600c4b08e00c4be3586b600b",
+          "new": "024b7b444360022383607047ce91300043684bb18068002806dd0228c8bf02200b6010600120704700207047d0f800c00e4b7b449c4501d1fff7eabf0c",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf38e",
+          "old": "03e00b4be3586b600b4be3581b68ab6007f10807bd46b0bd00bf1603070192022600a4290500d00a030054c40300e4f201",
+          "new": "7b449c4501d100f05eb80a4b7b449c4501d100f0c6b8436833b18068002803dd0b601060012070470020704700bf520026",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf3c0",
+          "old": "d89701",
+          "new": "defc25",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf3c4",
+          "old": "78f102",
+          "new": "e2e025",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf444",
+          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f5d4eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd160307019e012600f8c803004c310100f489030008a1",
+          "new": "024b7b444360022383607047f294300043686bb1806800280add032801d1043302200228c8bf02200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf4a3",
+          "old": "00",
+          "new": "bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf520",
+          "old": "b0b582b000af07f10801104c054600230d487c4401f8013df5f566eb80b9fb79502b01d0562b04d1094be3586b60094b03e0094be3586b60084be3581b68ab6007f10807bd46b0bd16030701c20026000cb6040098a00100d8b1",
+          "new": "024b7b4443600323836070475285300043684bb18068002806dd0328c8bf03200b601060012070470020704700bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xcaf57b",
+          "old": "004c110300",
+          "new": "bf00bf00bf",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe422f4",
+          "old": "d5b3",
+          "new": "25a9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "d8b3",
+          "new": "3ba9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "02",
+          "new": "00",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f8",
+          "new": "f9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "20",
+          "new": "0e",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "01",
+          "new": "f9",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "8b",
+          "new": "c2",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe67004",
+          "old": "088497",
+          "new": "b0b0b0",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe7b0f4",
+          "old": "7cb6fe7f",
+          "new": "b0b0b080",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe7b114",
+          "old": "98b6fe7f",
+          "new": "b0b0b080",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        },
+        {
+          "offset": "0xe7b134",
+          "old": "b4b6fe7f",
+          "new": "b0b0b080",
+          "role": "Unified FTP menu; remove duplicate auto transfer and keep owned lists"
+        }
+      ],
+      "name": "unified_menu_native_native",
+      "writer": "menu_native_wifi.elf",
+      "writer_sha256": "551d3e8fc2eb9842c61adeb590749b19327fc86fee34cbf0701d515cde5a6a97"
     }
   ],
   "dns_runtime": {
@@ -1040,5 +1532,97 @@
     "probe": "dns_probe.elf",
     "probe_sha256": "9b7ade1051f1ede67f04cbefda03f97a580acf183a4c2ab774044507eecb8da2",
     "probe_bytes": 3120
-  }
+  },
+  "stable_rollback": [
+    {
+      "name": "tv_rollback_view",
+      "target": "/usr/lib/viewUnified2.so",
+      "original_sha256": "7469ec6b467a6c8d430e644861ea36d8df13b82cda023e43f60d6f76ea9012c4",
+      "candidate_sha256": "44e67a527157c44a71f89aa526cbe09f248e3437a7a4326e2ab2e79e627f6e96",
+      "original_md5": "8b15805d93222507082fc403441ae225",
+      "candidate_md5": "cabbcc785a98a9c0d1fcf8f323b097c3",
+      "patches": [
+        {
+          "offset": "0x2f25d0",
+          "old": "01",
+          "new": "03",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f2e68",
+          "old": "44",
+          "new": "3c",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f3348",
+          "old": "03",
+          "new": "02",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0x2f3d80",
+          "old": "4477",
+          "new": "34b8",
+          "role": "FTP and View on TV: network menu"
+        }
+      ],
+      "writer": "tv_rollback_view.elf",
+      "writer_sha256": "89a62b87b5a1052132fca8e9f3b47861fb998a2273144e14cbf7699c57ea18e5"
+    },
+    {
+      "target": "/usr/lib/CautionConfig.so",
+      "original_sha256": "8cbcb6fdc084ae9872896c67b5041547d11dc983d5737d9e87ab85be03788065",
+      "candidate_sha256": "fb2d2d3836de3b76f74b86f76197506bc4a26cd0e8cb7a77b2d20355748fa3e7",
+      "original_md5": "756c2722d1e509920286cb667aebd80e",
+      "candidate_md5": "f766ec965e65c40bdfc45c161477b16a",
+      "patches": [
+        {
+          "offset": "0xe422f4",
+          "old": "d5b3",
+          "new": "25a9",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42300",
+          "old": "d8b3",
+          "new": "3ba9",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4230c",
+          "old": "02",
+          "new": "00",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42324",
+          "old": "f8",
+          "new": "f9",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42328",
+          "old": "20",
+          "new": "0e",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe42330",
+          "old": "01",
+          "new": "f9",
+          "role": "FTP and View on TV: network menu"
+        },
+        {
+          "offset": "0xe4233c",
+          "old": "8b",
+          "new": "c2",
+          "role": "FTP and View on TV: network menu"
+        }
+      ],
+      "name": "tv_rollback_menu",
+      "writer": "tv_rollback_menu.elf",
+      "writer_sha256": "036b1159755e19428d77f60f4c10c8c198f6008f266b72118f592f3d0069d50a"
+    }
+  ]
 }

@@ -1,8 +1,13 @@
 # sony-zv1-ftp-unlock
 
+> [!WARNING]
+> **Beta v2027.01.01-beta.1 for ZV-1 2.01.** Three network pages (6 + 6 + 1). FTP is third, View on TV fourth, and later items shift down. Paging and FTP entry were checked in QEMU only. View on TV was disabled in the VM; casting is unverified. A VM boot exception also occurred during retesting.
+>
+> **If buttons select the wrong item, the cursor is misaligned, or paging fails, stop and return to [v2026.12.26](https://github.com/ZAKE-Z/sony-zv1-ftp-unlock/releases/tag/v2026.12.26).** Keep the beta folder and extracted dependencies. Connect as below and run `python scripts/en_2_unlock_ftp.py --rollback-stable` from the beta folder. This restores the previous menu while preserving profiles. Append `--verify` to check after reboot, then use the stable tools. **Step 4 clears FTP settings; do not use it for a version rollback.**
+
 English | [简体中文](README.zh-CN.md)
 
-Unlocks FTP on a Sony ZV-1 by replacing **View on TV** and applying initialization, transfer, menu and icon patches. A separate script writes FTP1–FTP9 from JSON.
+Unlocks FTP on a Sony ZV-1 by inserting FTP before **View on TV** and applying initialization, transfer, menu and icon patches. A separate script writes FTP1–FTP9 from JSON.
 
 **Experimental, tested on one owner's camera only. There is currently no proven way to return every setting and file to a perfectly untouched factory state. Firmware reinstall, camera initialization and this project's restore operation can each leave detectable changes. Use with care and only if you accept that limitation.** Supported firmware: `29114_04.2021031701`. Earlier revisions connected and transferred photos successfully; the owner confirmed the IP/port fix. The new install/restore/version workflows have not all been validated on camera. See [known issues](docs/KNOWN_ISSUES.md).
 

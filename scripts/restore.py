@@ -4,7 +4,7 @@ from pathlib import Path
 import argparse,datetime,hashlib,json,re,secrets,sys
 ROOT=Path(__file__).resolve().parents[1]
 def stock_variants(catalog):
- writers={'/usr/lib/libObj.so':'auto_obj_native_wifi.elf','/usr/lib/viewUnified2.so':'auto_view_native.elf','/usr/lib/CautionConfig.so':'menu_native_wifi.elf','/usr/lib/viewUnified4.so':'bounded_input_dns.elf'}
+ writers={'/usr/lib/libObj.so':'auto_obj_native_wifi.elf','/usr/lib/viewUnified2.so':'tv_auto_view_native.elf','/usr/lib/CautionConfig.so':'tv_menu_native_wifi.elf','/usr/lib/viewUnified4.so':'bounded_input_dns.elf'}
  result=[]
  for target,writer in writers.items():
   rows=[v for v in catalog['variants'] if v['target']==target and v['writer']==writer]

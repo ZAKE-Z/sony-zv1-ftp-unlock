@@ -34,8 +34,20 @@ def validate(catalog):
         b = (ROOT/'assets'/name).read_bytes()
         assert len(b) == info['bytes'] and sha(b) == info['sha256']
 
-def run(args):
+def operation_catalog(args):
     catalog = json.loads((ROOT/'resources/catalog.json').read_text(encoding='utf-8'))
+    if getattr(args, 'rollback_stable', False):
+        # Only the two beta files can change. Require the other two to
+        # already match stable, even in a partially rolled-back installation.
+        rollback = {v['target']:v for v in catalog['stable_rollback']}
+        catalog['variants'] = [
+            rollback.get(v['target'], dict(v, original_md5=v['candidate_md5']))
+            for v in final_variants(catalog)
+        ]
+    return catalog
+
+def run(args):
+    catalog = operation_catalog(args)
     if not getattr(args, 'skip_local_assets', False):
         validate(catalog)
     sys.path.insert(0, args.runtime_root)
@@ -90,6 +102,8 @@ def run(args):
                             else: raise RuntimeError('Missing existence response')
                         report.update(source_hashes=actual, selected=[v['name'] for v in selected], missing_libraries=missing)
                         save()
+                        if getattr(args, 'rollback_stable', False) and missing:
+                            raise RuntimeError('Stable rollback requires all FTP dependencies')
                         if args.verify:
                             assert not selected and not missing, 'Installation incomplete'
                         if args.check:
@@ -384,10 +398,11 @@ def main():
     p.add_argument('--validate', action='store_true', help=tr('仅检查本地固件资源，不访问相机'))
     p.add_argument('--check', action='store_true', help=tr('只读检查相机固件，不写入'))
     p.add_argument('--verify', action='store_true', help=tr('只读核验 FTP 固件已安装，不写入'))
+    p.add_argument('--rollback-stable', action='store_true', help='Return the beta menu to v2026.12.26 / 回退至上一稳定版，保留 FTP 配置')
     args = p.parse_args()
     if sum((args.validate, args.check, args.verify)) > 1:
         p.error(tr('检查模式一次只能选择一个'))
-    catalog = json.loads((ROOT/'resources/catalog.json').read_text(encoding='utf-8'))
+    catalog = operation_catalog(args)
     if any(not (ROOT/'assets'/name).is_file() for name in catalog['libraries']):
         from extract_firmware import prepare
         prepare()
@@ -415,9 +430,14 @@ def main():
                 break
             except Exception:
                 if attempt == 2:
+                    if args.rollback_stable:
+                        raise RuntimeError('Reconnect USB and verify with --rollback-stable --verify')
                     raise RuntimeError('固件已写入，USB 重启核验未完成；重连后用第 2 步 --verify 核验。')
                 time.sleep(5)
-    print('FTP 固件修改已完成。要写入 FTP1–FTP9 地址，请另运行第 3 步。')
+    if args.rollback_stable:
+        print('已回退至 v2026.12.26 / Stable menu restored. Use v2026.12.26 for step 3.')
+    else:
+        print('FTP 固件修改已完成。要写入 FTP1–FTP9 地址，请另运行第 3 步。')
 
 
 if __name__ == '__main__':

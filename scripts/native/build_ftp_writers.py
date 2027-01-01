@@ -30,8 +30,8 @@ def main():
         start = Path(tmp) / 'start.S'
         start.write_text('.symver __libc_start_main,__libc_start_main@GLIBC_2.4\n'
                          + (HERE / 'start.S').read_text())
-        for row in catalog['variants']:
-            if row['target'] not in ('/usr/lib/libObj.so', '/usr/lib/CautionConfig.so'):
+        for row in catalog['variants'] + catalog['stable_rollback']:
+            if not row['writer'].startswith('tv_') and row['target'] != '/usr/lib/libObj.so':
                 continue
             (Path(tmp) / 'plan.h').write_text(header(row['patches']))
             output = ROOT / 'assets' / row['writer']

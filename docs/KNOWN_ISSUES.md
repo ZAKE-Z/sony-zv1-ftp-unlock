@@ -6,7 +6,7 @@
 | Full factory restoration | Step 4 restore, in-camera initialization, official 2.01 reinstall after changing the reported version, or a combination may help, but each can leave changes or traces. Even reinstalling 2.01 does not guarantee an untouched state |
 | Camera coverage | Previously successful FTP transfer on the owner's single ZV-1 only; no guarantee for other units or models |
 | IP/port entry | Owner confirmed the first-edit system error is fixed on one ZV-1. Persistence and other units have not been independently verified |
-| Final menu | Single auto-transfer item and adjusted paging installed/verified as files in prior work; latest navigation still needs on-camera confirmation |
+| Beta menu | VM only; casting unverified. For key or paging problems use beta step 2 with `--rollback-stable` to return to v2026.12.26 |
 | New workflow | Actual extraction from both original packages passes and all five generated hashes match. Root install/restore/version workflow has only offline tests, not fresh on-camera end-to-end verification |
 | Transfer / DISP | Earlier user tests passed connection, photo transfer and hiding the FTP icon. Does not cover all servers, RAW, FTPS or background transfer scenarios |
 | Connection type | FTP defaults to Wi-Fi; the wired/wireless selector is hidden |
